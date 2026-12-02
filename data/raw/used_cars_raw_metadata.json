@@ -1,0 +1,125 @@
+{
+  "collection_date": "2026-12-02",
+  "source": "tayara.tn",
+  "collection_method": "polite_ssr_next_data_fetch",
+  "output_file": "data\\raw\\used_cars_raw.csv",
+  "requested_target_count": 3500,
+  "collected_count": 3500,
+  "pages_fetched": 121,
+  "last_page_fetched": 118,
+  "total_hits_reported_by_site": 6344,
+  "errors_count": 23,
+  "errors": [
+    {
+      "url": "https://www.tayara.tn/item/6b0fd08493934e16d5bccc8f/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/item/6b0fd06a93934e16d5bccc88/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/item/6b0fd02c28cf9f77de97ddf3/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/item/6b0fcd2628cf9f77de97dd2f/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/item/6b0fcc9828cf9f77de97dd0d/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/item/6b0fcc4c93934e16d5bccb7c/",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=5",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=6",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=7",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=8",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=9",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=10",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=11",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=12",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=13",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=14",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=15",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=16",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=17",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=18",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=19",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/listing/c/v%C3%A9hicules/voitures/?page=20",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "url": "https://www.tayara.tn/item/6aea343e93934e16d5acd143/",
+      "error": "Remote end closed connection without response"
+    }
+  ],
+  "unmapped_ad_param_labels": [],
+  "missing_value_counts": {
+    "listing_id": 0,
+    "source": 0,
+    "collection_date": 0,
+    "title": 0,
+    "brand": 113,
+    "model": 297,
+    "year": 166,
+    "mileage_km": 199,
+    "fuel": 126,
+    "transmission": 87,
+    "horsepower_cv": 414,
+    "engine_capacity": 406,
+    "body_type": 456,
+    "condition": 247,
+    "governorate": 231,
+    "price_tnd": 0
+  }
+}

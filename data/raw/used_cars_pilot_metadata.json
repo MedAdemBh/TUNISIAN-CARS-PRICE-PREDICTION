@@ -1,0 +1,31 @@
+{
+  "collection_date": "2026-12-01",
+  "source": "tayara.tn",
+  "collection_method": "polite_ssr_next_data_fetch",
+  "output_file": "data\\raw\\used_cars_pilot.csv",
+  "requested_target_count": 150,
+  "collected_count": 150,
+  "pages_fetched": 5,
+  "total_hits_reported_by_site": 6329,
+  "errors_count": 0,
+  "errors": [],
+  "unmapped_ad_param_labels": [],
+  "missing_value_counts": {
+    "listing_id": 0,
+    "source": 0,
+    "collection_date": 0,
+    "title": 0,
+    "brand": 3,
+    "model": 10,
+    "year": 4,
+    "mileage_km": 7,
+    "fuel": 6,
+    "transmission": 0,
+    "horsepower_cv": 14,
+    "engine_capacity": 12,
+    "body_type": 16,
+    "condition": 4,
+    "governorate": 6,
+    "price_tnd": 0
+  }
+}

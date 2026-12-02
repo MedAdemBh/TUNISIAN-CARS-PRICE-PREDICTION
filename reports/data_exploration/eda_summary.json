@@ -1,0 +1,188 @@
+{
+  "total_listings": 150,
+  "columns": [
+    "listing_id",
+    "source",
+    "collection_date",
+    "title",
+    "brand",
+    "model",
+    "year",
+    "mileage_km",
+    "fuel",
+    "transmission",
+    "horsepower_cv",
+    "engine_capacity",
+    "body_type",
+    "condition",
+    "governorate",
+    "price_tnd"
+  ],
+  "dtypes": {
+    "listing_id": "str",
+    "source": "str",
+    "collection_date": "str",
+    "title": "str",
+    "brand": "str",
+    "model": "str",
+    "year": "float64",
+    "mileage_km": "float64",
+    "fuel": "str",
+    "transmission": "str",
+    "horsepower_cv": "str",
+    "engine_capacity": "str",
+    "body_type": "str",
+    "condition": "str",
+    "governorate": "str",
+    "price_tnd": "float64"
+  },
+  "missing_counts": {
+    "listing_id": 0,
+    "source": 0,
+    "collection_date": 0,
+    "title": 0,
+    "brand": 3,
+    "model": 10,
+    "year": 4,
+    "mileage_km": 7,
+    "fuel": 6,
+    "transmission": 0,
+    "horsepower_cv": 14,
+    "engine_capacity": 12,
+    "body_type": 16,
+    "condition": 4,
+    "governorate": 6,
+    "price_tnd": 0
+  },
+  "missing_pct": {
+    "listing_id": 0.0,
+    "source": 0.0,
+    "collection_date": 0.0,
+    "title": 0.0,
+    "brand": 2.0,
+    "model": 6.67,
+    "year": 2.67,
+    "mileage_km": 4.67,
+    "fuel": 4.0,
+    "transmission": 0.0,
+    "horsepower_cv": 9.33,
+    "engine_capacity": 8.0,
+    "body_type": 10.67,
+    "condition": 2.67,
+    "governorate": 4.0,
+    "price_tnd": 0.0
+  },
+  "duplicates": {
+    "exact_listing_id_duplicates": 0,
+    "content_duplicates": 4
+  },
+  "price_issues": {
+    "missing": 0,
+    "zero": 37,
+    "negative": 0,
+    "shorthand_under_1000": 33,
+    "suspicious_1000_to_4999": 2,
+    "suspicious_over_500k": 1
+  },
+  "realistic_price_stats": {
+    "count_realistic_5k_500k": 77,
+    "min_tnd": 12000.0,
+    "median_tnd": 40500.0,
+    "mean_tnd": 47220.78,
+    "max_tnd": 269900.0,
+    "std_tnd": 34785.34
+  },
+  "year_issues": {
+    "missing": 4,
+    "non_numeric": 0,
+    "month_dot_year_format": 1,
+    "out_of_range_lt1980_or_future": 1
+  },
+  "mileage_issues": {
+    "missing": 7,
+    "non_numeric": 0,
+    "dot_thousands_format": 0,
+    "shorthand_under_1000": 39,
+    "extreme_over_600k": 1
+  },
+  "consistency": {
+    "brand_unique_raw": 31,
+    "brand_unique_normalized": 31,
+    "model_unique_raw": 87,
+    "model_unique_normalized": 87
+  },
+  "distributions": {
+    "top_brands": {
+      "Hyundai": 18,
+      "Volkswagen": 17,
+      "Citroen": 12,
+      "Mercedes-Benz": 11,
+      "Suzuki": 11,
+      "Kia": 9,
+      "Ford": 8,
+      "Renault": 7,
+      "BMW": 7,
+      "Toyota": 6,
+      "Fiat": 6,
+      "Peugeot": 5,
+      "Seat": 4,
+      "Audi": 3,
+      "Mazda": 3
+    },
+    "top_models": {
+      "I 10": 6,
+      "Polo": 6,
+      "Clio": 5,
+      "Swift": 5,
+      "Rio": 4,
+      "Celerio": 4,
+      "Fiesta": 3,
+      "Picanto": 3,
+      "C3": 3,
+      "I 20": 3,
+      "Berlingo": 3,
+      "Classe C": 3,
+      "I 30": 2,
+      "Ibiza": 2,
+      "Mondeo": 2
+    },
+    "fuel": {
+      "Essence": 100,
+      "Diesel": 31,
+      "Hybride essence": 11,
+      "Missing": 6,
+      "Electrique": 2
+    },
+    "transmission": {
+      "Manuelle": 99,
+      "Automatique": 51
+    },
+    "governorate": {
+      "Tunis": 39,
+      "Sousse": 22,
+      "Sfax": 16,
+      "Ariana": 16,
+      "Ben Arous": 9,
+      "Bizerte": 9,
+      "Nabeul": 7,
+      "Médenine": 6,
+      "Missing": 6,
+      "Monastir": 5,
+      "Mahdia": 4,
+      "La Manouba": 3,
+      "Kairouan": 2,
+      "Gabès": 2,
+      "Kasserine": 2,
+      "Gafsa": 1,
+      "Zaghouan": 1
+    }
+  },
+  "source_file": "data/raw/used_cars_pilot.csv",
+  "charts": [
+    "01_missing_values.png",
+    "02_price_distribution.png",
+    "03_top_brands_models.png",
+    "04_year_mileage_distribution.png",
+    "05_fuel_transmission_governorate.png"
+  ]
+}
