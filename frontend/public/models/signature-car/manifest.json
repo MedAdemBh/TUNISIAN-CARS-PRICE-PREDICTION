@@ -1,0 +1,58 @@
+{
+  "id": "signature-car-carconcept",
+  "name": "CarConcept (Khronos Reference Sports Car)",
+  "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+  "creator": "Darmstadt Graphics Group GmbH / Eric Chadwick (based on CC0 Free Concept Car 004 by Unity Fan)",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) + Khronos LegalMark notice",
+  "originalFormat": "glTF-Binary (.glb, 11,778,688 bytes)",
+  "runtimeFormat": "glTF-Binary (.glb, EXT_meshopt_compression + KHR_mesh_quantization)",
+  "runtimeFileSizeBytes": 5954100,
+  "geometryStats": {
+    "meshes": 97,
+    "vertices": 162766,
+    "triangles": 213347
+  },
+  "materialStats": {
+    "materials": 29,
+    "textures": 14,
+    "variants": [
+      "Torched Graphite",
+      "Carmine Candy",
+      "Pearly Swirly"
+    ]
+  },
+  "coordinateSystem": "glTF right-handed Y-up (root BodyUnderside rotates internal Z-up chassis -90 deg X), meters",
+  "supportedInteractions": [
+    "wheel_rotation",
+    "front_wheel_steering",
+    "hood_open",
+    "door_open_left_right",
+    "rear_hatch_open",
+    "headlight_taillight_control",
+    "paint_variant_switching",
+    "cockpit_inspection"
+  ],
+  "knownLimitations": [
+    "Engine node (88 vertices / 60 triangles) is a simplified mechanical cover block with normal/ORM maps rather than a multi-part engine assembly.",
+    "Raw wheel nodes carry pre-baked sample steering/spin rotation matrices; VehicleRig normalizes wheel orientation at load time.",
+    "BodyHeadlights is parented under BodyHood in the raw glTF; VehicleRig detaches and attaches it to BodyUnderside so headlights remain fixed when the hood opens."
+  ],
+  "logicalMappings": {
+    "root": "BodyUnderside",
+    "hood": "BodyHood",
+    "engine": "Engine",
+    "rearHatch": "BodyRearPanelsColor1",
+    "leftDoor": "BodyDoorLColor1",
+    "rightDoor": "BodyDoorRColor1",
+    "wheels": [
+      "WheelFrontL",
+      "WheelFrontR",
+      "WheelRearL",
+      "WheelRearR"
+    ],
+    "headlights": "BodyHeadlights",
+    "taillights": "BodyTaillights",
+    "interior": "InteriorDashMid",
+    "steeringWheel": "InteriorSteeringCylinder"
+  }
+}

@@ -1,0 +1,34 @@
+/* Monochromatic Design System Tokens — Tunisian Automotive Intelligence (Phase F3)
+ * Pure White (#FFFFFF), Off White (#F7F7F7), Light Grey (#E5E5E5),
+ * Border Grey (#D1D1D1), Secondary Text (#777777), Primary Text (#111111),
+ * Pure Black (#000000), Success Green (#38852D).
+ */
+
+:root {
+  /* Core Palette */
+  --color-white: #ffffff;
+  --color-off-white: #f7f7f7;
+  --color-light-grey: #e5e5e5;
+  --color-border-grey: #d1d1d1;
+  --color-secondary-text: #777777;
+  --color-primary-text: #111111;
+  --color-black: #000000;
+
+  /* Semantic Colors */
+  --color-success: #38852d;
+  --color-error: #b91c1c;
+
+  /* Surfaces & Hairlines */
+  --surface-canvas: var(--color-white);
+  --surface-panel: var(--color-white);
+  --surface-subtle: var(--color-off-white);
+  --border-hairline: var(--color-light-grey);
+  --border-control: var(--color-border-grey);
+
+  /* Typography */
+  --font-sans: var(--font-geist), "Geist", system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-none: 0px;
+  --radius-subtle: 2px;
+}

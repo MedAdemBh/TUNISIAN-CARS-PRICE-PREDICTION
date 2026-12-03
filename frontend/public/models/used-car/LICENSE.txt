@@ -1,0 +1,19 @@
+Asset: Five-door compact hatchback (runtime optimized GLB)
+Source: https://www.innerscene.com/tools/library/3d-parts/blue-five-door-compact-hatchback-5b95b2a0
+Original File: blue-five-door-compact-hatchback-5b95b2a0.glb (5,037,904 bytes)
+
+License: Creative Commons Zero v1.0 Universal (CC0 1.0 Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Summary of CC0 Terms:
+- Original Innerscene 3D Parts Library model released into the public domain.
+- Free to copy, modify, distribute, and use for any purpose, including commercial
+  projects, without asking permission or providing attribution (attribution included
+  here for provenance).
+
+Modifications made for KARHABTI runtime delivery:
+- Compressed geometry buffer with Meshopt (EXT_meshopt_compression) via @gltf-transform/cli.
+- Non-destructive runtime PBR material customization in Three.js converting the exterior
+  coachwork to a faded vintage red finish with procedural roughness/micro-wear variation,
+  worn tire rubber, and aged alloy rims.
+- Runtime wheel-assembly pivot grouping for independent wheel rolling and front steering.

@@ -1,0 +1,24 @@
+Asset: CarConcept (runtime optimized GLB)
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+
+Copyright (c) 2024, Darmstadt Graphics Group GmbH
+Creator / Author: Eric Chadwick (Model and textures)
+Original Base Model: "Free Concept Car 004" by Unity Fan (CC0 Public Domain)
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Summary of CC BY 4.0 Terms:
+- You are free to share (copy and redistribute) and adapt (remix, transform, and build upon)
+  the material for any purpose, even commercially.
+- You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+
+Additional Legal Mark Notice:
+- Copyright (c) 2015, 2017 Khronos Group — Non-copyrightable logos (Khronos & 3D Commerce).
+  https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/LICENSES/LicenseRef-LegalMark-Khronos.txt
+
+Modifications made for runtime delivery:
+- Compressed geometry buffer with Meshopt (EXT_meshopt_compression) via @gltf-transform/cli.
+- Runtime material variant defaults to "Torched Graphite" (built-in KHR_materials_variants).
+- Runtime transform normalization and pivot wrappers applied in Three.js for independent door, hood,
+  wheel roll/steering, and headlight animation control.

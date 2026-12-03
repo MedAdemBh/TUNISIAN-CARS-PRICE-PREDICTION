@@ -1,0 +1,48 @@
+{
+  "id": "used-car-compact-hatchback",
+  "name": "1990s European Five-Door Compact Hatchback (Aged Red)",
+  "source": "https://www.innerscene.com/tools/library/3d-parts/blue-five-door-compact-hatchback-5b95b2a0",
+  "creator": "Innerscene 3D Parts Library",
+  "license": "CC0 1.0 Public Domain",
+  "originalFormat": "glTF-Binary (.glb, 5,037,904 bytes)",
+  "runtimeFormat": "glTF-Binary (.glb, EXT_meshopt_compression + KHR_mesh_quantization)",
+  "runtimeFileSizeBytes": 1774388,
+  "geometryStats": {
+    "meshes": 314,
+    "vertices": 133465,
+    "triangles": 130902
+  },
+  "materialStats": {
+    "materials": 10,
+    "textures": 0,
+    "variants": [
+      "Aged Vintage Red"
+    ]
+  },
+  "coordinateSystem": "glTF Y-up, meters (rotated +90 deg Y at runtime so front faces +Z)",
+  "supportedInteractions": [
+    "wheel_rotation",
+    "front_wheel_steering",
+    "headlight_taillight_control",
+    "exterior_inspection",
+    "windshield_cabin_peek"
+  ],
+  "knownLimitations": [
+    "Exterior + visible cabin geometry only: hood does not open and no engine bay mesh is present.",
+    "Doors are fused into the body shell and do not open independently.",
+    "Aged red paint wear and subtle scratches are applied procedurally at runtime via Three.js PBR textures."
+  ],
+  "logicalMappings": {
+    "root": "Blue five-door compact hatchback",
+    "body": "Watertight 14-station body shell",
+    "wheelSuffixes": [
+      "FL: base (no suffix)",
+      "FR: .001",
+      "RL: .002",
+      "RR: .003"
+    ],
+    "headlights": "Faceted headlamp reflector interior",
+    "taillights": "Flush corner wrapping ruby lamp lens",
+    "interior": "Center console / Steering rim"
+  }
+}
